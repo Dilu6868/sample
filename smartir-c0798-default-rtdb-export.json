@@ -1,0 +1,154 @@
+{
+  "ButtonNames": {
+    "ESP32_Sensor_01": [
+      null,
+      "ff"
+    ],
+    "SMARTIR0001": [
+      null,
+      "off",
+      "on",
+      "25 C",
+      "26 C",
+      "27 C",
+      "26 C",
+      "28 C",
+      "Swing Horizontal",
+      "27",
+      "28",
+      "Dis",
+      "20 C"
+    ],
+    "SMARTIR0003": [
+      null,
+      "On"
+    ]
+  },
+  "Button_count": {
+    "ESP32_Sensor_01": 1,
+    "IR001": 1,
+    "SMARTIR0001": 12,
+    "SMARTIR0002": 8,
+    "SMARTIR0003": 1
+  },
+  "Buttons": {
+    "ESP32_Sensor_01": [
+      null,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "IR001": [
+      null,
+      null,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "SMARTIR0001": {
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true
+    },
+    "SMARTIR0003": [
+      null,
+      null,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "DeviceOwners": {
+    "SMARTIR0002": "Ul1wKPusC9Tnvq3JKbGeHwqNyco2",
+    "SMARTIR0003": "k7a2PTthqYVgEyxrTLmNL38vWAD2",
+    "SMARTIR0004": "Ul1wKPusC9Tnvq3JKbGeHwqNyco2"
+  },
+  "Rec_New": {
+    "ESP32_Sensor_01": {
+      "0": 1,
+      "new": true
+    },
+    "SMARTIR0001": {
+      "new": false
+    },
+    "SMARTIR0003": {
+      "0": 1,
+      "new": true
+    }
+  },
+  "Schedules": {
+    "ESP32_Sensor_01": {
+      "New": true
+    },
+    "IR001": {
+      "1": [
+        1791691200
+      ],
+      "New": true
+    },
+    "SMARTIR0001": {
+      "1": [
+        1795492680
+      ],
+      "3": [
+        1795341120
+      ],
+      "7": [
+        1795756800,
+        1795757400
+      ],
+      "8": [
+        1795865400,
+        1795754700,
+        1795761960,
+        1795885200,
+        1795887000
+      ],
+      "12": [
+        1795952700
+      ],
+      "New": false
+    },
+    "SMARTIR0003": {
+      "New": true
+    }
+  },
+  "commands": {
+    "ESP32_Sensor_01": {
+      "button_cmd": "6"
+    },
+    "IR001": {
+      "button_cmd": "B1"
+    },
+    "SMARTIR0001": {
+      "button_cmd": "2",
+      "new": false
+    }
+  },
+  "sensor_data": {
+    "ESP32_Sensor_01": {
+      "humidity": 77.64,
+      "temperature": 29.01,
+      "timestamp": 1794077296
+    },
+    "SMARTIR0001": {
+      "humidity": 57.06,
+      "temperature": 32.31,
+      "timestamp": 1795953109
+    }
+  }
+}
